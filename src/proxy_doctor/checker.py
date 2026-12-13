@@ -184,6 +184,7 @@ async def probe_target(
             "timeout": httpx.Timeout(timeout),
             "follow_redirects": True,
             "headers": headers,
+            "trust_env": False,
         }
         if transport is not None:
             client_kwargs["transport"] = transport
