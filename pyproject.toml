@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxy-doctor"
+version = "0.1.0"
+description = "Fast async CLI to benchmark HTTP(S) and SOCKS5 proxies: latency (p50/p95), exit IP/ASN/ISP, hosting flags, proxy-header & DNS-leak warnings, and JSON/CSV export."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "IPCrazy", email = "hi@ipcrazy.com" }
+]
+keywords = [
+  "proxy",
+  "proxy-checker",
+  "socks5",
+  "http-proxy",
+  "residential-proxy",
+  "isp-proxy",
+  "cli",
+  "benchmark",
+  "network",
+  "ipcrazy"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: Proxy Servers",
+  "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = [
+  "httpx[socks]>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+proxy-doctor = "proxy_doctor.cli:main"
+
+[project.urls]
+Homepage = "https://ipcrazy.com/tools/proxy-checker"
+Website = "https://ipcrazy.com"
+Documentation = "https://docs.ipcrazy.com"
+Repository = "https://github.com/ipcrazy-com/proxy-doctor"
+Issues = "https://github.com/ipcrazy-com/proxy-doctor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
