@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "proxy-doctor"
+name = "ipcrazy-proxy-doctor"
 version = "0.1.0"
 description = "Fast async CLI to benchmark HTTP(S) and SOCKS5 proxies: latency (p50/p95), exit IP/ASN/ISP, hosting flags, proxy-header & DNS-leak warnings, and JSON/CSV export."
 readme = "README.md"
@@ -55,6 +55,7 @@ Website = "https://ipcrazy.com"
 Documentation = "https://docs.ipcrazy.com"
 Repository = "https://github.com/ipcrazy-com/proxy-doctor"
 Issues = "https://github.com/ipcrazy-com/proxy-doctor/issues"
+X = "https://x.com/IPCrazy_com"
 
 [tool.setuptools.packages.find]
 where = ["src"]

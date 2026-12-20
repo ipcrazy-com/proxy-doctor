@@ -7,3 +7,7 @@ build/
 .pytest_cache/
 .env
 *.csv
+
+node_modules/
+*.tgz
+package-lock.json

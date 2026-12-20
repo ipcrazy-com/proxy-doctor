@@ -1,0 +1,56 @@
+{
+  "name": "@ipcrazy/proxy-doctor",
+  "version": "0.1.0",
+  "description": "Fast async CLI to benchmark HTTP(S) & SOCKS5 proxies: latency (p50/p95), exit IP/ASN/ISP, hosting flags, proxy-header & DNS-leak warnings, and JSON/CSV export.",
+  "type": "module",
+  "main": "./js/index.mjs",
+  "exports": {
+    ".": "./js/index.mjs"
+  },
+  "bin": {
+    "proxy-doctor": "./bin/proxy-doctor.mjs"
+  },
+  "files": [
+    "bin/",
+    "js/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test js/tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "proxy",
+    "proxy-checker",
+    "socks5",
+    "socks5h",
+    "http-proxy",
+    "residential-proxy",
+    "isp-proxy",
+    "cli",
+    "benchmark",
+    "network",
+    "ipcrazy"
+  ],
+  "author": "IPCrazy <hi@ipcrazy.com>",
+  "license": "MIT",
+  "homepage": "https://ipcrazy.com/tools/proxy-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ipcrazy-com/proxy-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ipcrazy-com/proxy-doctor/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "http-proxy-agent": "^7.0.2",
+    "https-proxy-agent": "^7.0.5",
+    "socks-proxy-agent": "^8.0.5"
+  }
+}

@@ -1,9 +1,13 @@
 # proxy-doctor
 
 [![CI](https://github.com/ipcrazy-com/proxy-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/ipcrazy-com/proxy-doctor/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@ipcrazy/proxy-doctor?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@ipcrazy/proxy-doctor)
+[![PyPI](https://img.shields.io/pypi/v/ipcrazy-proxy-doctor?style=flat-square&color=3775a9)](https://pypi.org/project/ipcrazy-proxy-doctor/)
+[![Node 18+](https://img.shields.io/badge/Node-18+-16a34a?style=flat-square)](https://nodejs.org/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-2563eb?style=flat-square)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](./LICENSE)
 [![IPCrazy Tools](https://img.shields.io/badge/Web_Tools-ipcrazy.com/tools-0f172a?style=flat-square)](https://ipcrazy.com/tools)
+[![X @IPCrazy_com](https://img.shields.io/badge/X-@IPCrazy__com-000000?style=flat-square&logo=x)](https://x.com/IPCrazy_com)
 
 **`proxy-doctor`** is a fast, provider-agnostic async CLI for testing and benchmarking **HTTP**, **HTTPS**, and **SOCKS5 (`socks5h://`)** proxies from your terminal or CI/CD pipeline.
 
@@ -22,11 +26,25 @@ Check any proxy list in seconds: liveness, `p50 / p95` latency, exit IP & geoloc
 
 ## Installation
 
+### Node.js / npm (zero-install with `npx`)
+
 ```bash
-pip install "git+https://github.com/ipcrazy-com/proxy-doctor.git"
+# Run directly without installing
+npx @ipcrazy/proxy-doctor --direct
+
+# Or install globally
+npm install -g @ipcrazy/proxy-doctor
 ```
 
-Or install locally in editable mode:
+### Python / PyPI
+
+```bash
+pip install ipcrazy-proxy-doctor
+# or run ephemerally with uvx
+uvx --from ipcrazy-proxy-doctor proxy-doctor --direct
+```
+
+Or install from source in editable mode:
 
 ```bash
 git clone https://github.com/ipcrazy-com/proxy-doctor.git
@@ -103,4 +121,4 @@ Need WebRTC ICE candidate checks, multi-source DNSBL blacklist scans, or interac
 - **[Proxy Checker](https://ipcrazy.com/tools/proxy-checker)** · **[IP Lookup & ASN](https://ipcrazy.com/tools/ip-lookup)** · **[IP Blacklist Check](https://ipcrazy.com/tools/ip-blacklist-check)**
 - **[DNS Leak Test](https://ipcrazy.com/tools/dns-leak-test)** · **[WebRTC Leak Test](https://ipcrazy.com/tools/webrtc-leak-test)** · **[IPv6 Dual-Stack Test](https://ipcrazy.com/tools/ipv6)**
 
-Maintained by **[IPCrazy](https://ipcrazy.com)** — Global Dynamic Residential & Native Static ISP Proxy Network ([Documentation](https://docs.ipcrazy.com) · [Pricing](https://ipcrazy.com/pricing) · `hi@ipcrazy.com`).
+Maintained by **[IPCrazy](https://ipcrazy.com)** — Global Dynamic Residential & Native Static ISP Proxy Network ([Documentation](https://docs.ipcrazy.com) · [Pricing](https://ipcrazy.com/pricing) · [X @IPCrazy_com](https://x.com/IPCrazy_com) · `hi@ipcrazy.com`).
