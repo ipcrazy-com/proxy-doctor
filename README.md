@@ -279,6 +279,10 @@ Need WebRTC ICE candidate checks, multi-source DNSBL blacklist scans, or interac
 
 Explore all tools at **[ipcrazy.com/tools](https://ipcrazy.com/tools)**.
 
+### Official Chrome Proxy Switcher (Manifest V3, Free & Open Source)
+
+Switching and testing HTTP(S)/SOCKS5 proxies directly in Chrome? Install **[IPCrazy Proxy on the Chrome Web Store](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh)** ([overview](https://ipcrazy.com/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)) — works standalone without an account, handles HTTP/HTTPS 407 auto-auth, supports Smart Paste & TXT/CSV import, and verifies live exit IPs in one click.
+
 ---
 
-Maintained by **[IPCrazy](https://ipcrazy.com)** — Global Dynamic Residential & Native Static ISP Proxy Network ([Documentation](https://docs.ipcrazy.com) · [Web Tools](https://ipcrazy.com/tools) · [X @IPCrazy_com](https://x.com/IPCrazy_com) · `hi@ipcrazy.com`).
+Maintained by **[IPCrazy](https://ipcrazy.com)** — Global Dynamic Residential & Native Static ISP Proxy Network ([Documentation](https://docs.ipcrazy.com) · [Chrome Extension](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh) · [Web Tools](https://ipcrazy.com/tools) · [X @IPCrazy_com](https://x.com/IPCrazy_com) · `hi@ipcrazy.com`).

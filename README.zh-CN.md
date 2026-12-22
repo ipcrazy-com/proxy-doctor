@@ -279,6 +279,10 @@ Web diagnostics & DNS/WebRTC leak tests: https://ipcrazy.com/tools
 
 访问全部工具：**[ipcrazy.com/tools](https://ipcrazy.com/tools)**。
 
+### 官方开源 Chrome 代理切换插件（Manifest V3）
+
+需要在 Chrome 浏览器中一键切换并验证 HTTP(S)/SOCKS5 代理？免费安装 **[IPCrazy Proxy（Chrome 应用商店）](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh)**（[功能介绍](https://ipcrazy.com/zh/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)）— 免账号即可独立使用，支持 407 无弹窗自动鉴权、智能粘贴/CSV 批量导入与实时出口 IP 检测。
+
 ---
 
-由 **[IPCrazy](https://ipcrazy.com)** 维护 — 全球动态住宅与原生静态 ISP 代理网络（[官方文档](https://docs.ipcrazy.com) · [在线工具](https://ipcrazy.com/tools) · [X @IPCrazy_com](https://x.com/IPCrazy_com) · `hi@ipcrazy.com`）。
+由 **[IPCrazy](https://ipcrazy.com)** 维护 — 全球动态住宅与原生静态 ISP 代理网络（[官方文档](https://docs.ipcrazy.com) · [Chrome 插件](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh) · [在线工具](https://ipcrazy.com/tools) · [X @IPCrazy_com](https://x.com/IPCrazy_com) · `hi@ipcrazy.com`）。
